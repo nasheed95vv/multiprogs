@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16803d">
+  <meta name="description" content="MultiProgs — каталог приложений, игр и полезных программ.">
+  <title>MultiProgs — приложения и игры</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./config.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="MultiProgs — главная"><span class="brand-mark">M</span><span>Multi<span class="brand-accent">Progs</span></span></a>
+      <div class="top-actions">
+        <button id="langToggle" class="ghost-btn" type="button" aria-label="Change language">EN</button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Сменить тему">☾</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap main">
+    <section class="hero" id="hero">
+      <div class="eyebrow" data-i18n="eyebrow">ПРОГРАММЫ И ИГРЫ</div>
+      <h1 data-i18n="headline">Всё нужное — <span>в одном месте</span></h1>
+      <p class="hero-copy" data-i18n="subheadline">Приложения, игры и инструменты от независимых разработчиков.</p>
+      <div class="searchbar"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Поиск приложений и игр…" autocomplete="off"><kbd>⌘ K</kbd></div>
+    </section>
+
+    <section id="catalogSection" class="catalog-section">
+      <div class="section-heading"><div><div class="eyebrow" data-i18n="catalogEyebrow">КАТАЛОГ</div><h2 data-i18n="catalogTitle">Приложения и игры</h2></div><div class="catalog-tools"><span id="resultCount" class="result-count"></span><select id="sortSelect" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="name">По названию</option><option value="downloads">По загрузкам</option></select></div></div>
+      <nav class="filters" id="filters" aria-label="Категории">
+        <button class="filter active" data-platform="all" data-i18n="all">Все</button>
+        <button class="filter" data-platform="android" data-i18n="android">Android</button>
+        <button class="filter" data-platform="game" data-i18n="games">Игры</button>
+        <button class="filter" data-platform="windows" data-i18n="windows">Windows</button>
+        <button class="filter" data-platform="browser" data-i18n="browser">Расширения</button>
+        <button class="filter" data-platform="tool" data-i18n="tools">Инструменты</button>
+      </nav>
+      <div id="status" class="status"><span class="spinner"></span><span data-i18n="loading">Загружаем каталог…</span></div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="howto" id="howto">
+      <div class="howto-icon">↗</div><div><h3 data-i18n="howTitle">Приложения публикуются через GitHub</h3><p data-i18n="howText">Новые версии появляются в каталоге автоматически после публикации релиза в GitHub.</p></div>
+    </section>
+    <section id="detail" class="detail" hidden></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="./"><span class="brand-mark">M</span><span>Multi<span class="brand-accent">Progs</span></span></a><span data-i18n="footer">Каталог приложений и игр</span><a id="contactLink" href="mailto:ra1111vvhh@gmail.com">Связаться</a></div></footer>
+</body>
+</html>
